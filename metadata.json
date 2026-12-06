@@ -1,0 +1,6 @@
+{
+  "name": "Cube Vault",
+  "description": "A 3D precision cube parkour speedrunning game with wall-jumps, air dashes, bounce pads, and four handcrafted sky courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
